@@ -6,6 +6,7 @@
     <title>古典诗词 - 华夏雅韵 · 中国传统文化网</title>
     <meta name="description" content="唐诗宋词名篇赏析，品读古典诗词中的意境、情感与风骨。">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/detail.css">
 </head>
 <body>
 
@@ -33,7 +34,7 @@
     <!-- ========== 栏目横幅 ========== -->
     <section class="page-banner" style="background-image:url('images/poetry-libai.jpg');">
         <div class="container">
-            <p class="crumb"><a href="index.html">首页</a> / 古典诗词</p>
+            <p class="crumb" data-detail="crumb"><a href="index.html">首页</a> / 古典诗词</p>
             <h1>古典诗词</h1>
             <p>诗言志，词抒情，一字一句皆是千年回响</p>
         </div>
@@ -48,14 +49,14 @@
             </div>
 
             <div class="tab-group reveal">
-                <div class="tabs" role="tablist">
+                <div class="tabs" role="tablist" data-detail="tabs">
                     <button class="tab-btn active" data-panel="poem1" role="tab">李白 · 静夜思</button>
                     <button class="tab-btn" data-panel="poem2" role="tab">杜甫 · 春望</button>
                     <button class="tab-btn" data-panel="poem3" role="tab">苏轼 · 水调歌头</button>
                 </div>
 
                 <!-- 第一首 -->
-                <div class="tab-panel active" id="poem1">
+                <div class="tab-panel active" id="poem1" data-detail="poem1">
                     <div class="poem-box">
                         <img src="images/poetry-libai.jpg" alt="李白月下独酌水墨画">
                         <div class="poem-text">
@@ -71,7 +72,7 @@
                 </div>
 
                 <!-- 第二首 -->
-                <div class="tab-panel" id="poem2">
+                <div class="tab-panel" id="poem2" data-detail="poem2">
                     <div class="poem-box">
                         <img src="images/poetry-landscape.jpg" alt="水墨山水与亭台">
                         <div class="poem-text">
@@ -89,7 +90,7 @@
                 </div>
 
                 <!-- 第三首 -->
-                <div class="tab-panel" id="poem3">
+                <div class="tab-panel" id="poem3" data-detail="poem3">
                     <div class="poem-box">
                         <img src="images/festival-midautumn.jpg" alt="中秋圆月与月饼">
                         <div class="poem-text">
@@ -117,7 +118,7 @@
                 </figure>
                 <div class="split-text reveal">
                     <h3>四步读懂一首诗词</h3>
-                    <ol class="step-list">
+                    <ol class="step-list" data-detail="step-poem">
                         <li><strong>知人论世：</strong>了解作者生平与时代背景，才能听懂诗中的弦外之音。</li>
                         <li><strong>诵读涵泳：</strong>反复朗读，感受平仄节奏与音韵之美。</li>
                         <li><strong>品味意象：</strong>月、柳、雁、菊等意象，承载着特定的文化情感。</li>
@@ -200,7 +201,8 @@
     </div>
 </footer>
 
-<button id="backTop" title="回到顶部">↑</button>
+<button id="backTop" title="回到顶部" data-detail="backtop">↑</button>
 <script src="js/main.js"></script>
+<script src="js/detail.js"></script>
 </body>
 </html>
