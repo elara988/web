@@ -1,0 +1,109 @@
+============================================================
+华夏雅韵 · 中国传统文化网 —— AI 提示词记录文件
+本文件记录网站设计、图片、音频、视频生成过程中使用的全部提示词。
+============================================================
+
+一、网站整体设计提示词（用于生成页面结构与样式方案）
+------------------------------------------------------------
+提示词 1：
+请为“弘扬中国传统文化”课程作业设计一个静态网站，自拟子标题为“华夏雅韵”。
+要求：首页 + 4 个英文命名子页面（传统节日 festivals.html、古典诗词 poetry.html、
+非遗文化 heritage.html、关于我们 about.html）；配色为宣纸米色底、朱红点睛、
+墨色文字、赭金描边；使用弹性布局、卡片网格、图文分栏、表格、有序/无序列表、
+表单、音频、视频；不依赖任何第三方前端框架；页脚包含版权声明、制作人员介绍、
+联系方式；使用原生 JavaScript 实现导航高亮、标签页切换、图片放大、表单校验、
+回到顶部和滚动入场动画；兼顾响应式与无障碍。
+
+提示词 2：
+将页面风格定义为“传统书画 + 现代网页”的融合：标题使用楷体，正文使用微软雅黑；
+朱红印章式 Logo，灯笼轻摆动画，卡片 hover 上浮，宣纸纹理背景；所有素材原创生成。
+
+二、图片生成提示词（ImageGen）
+------------------------------------------------------------
+图片 1：images/hero-banner.jpg（首页横幅）
+Panoramic traditional Chinese ink wash painting, misty mountains, ancient pagoda
+and curved-roof pavilion among pine trees, soft sunrise glow, elegant cinematic
+composition, rich cultural atmosphere, high detail, no text, no watermark
+
+图片 2：images/festival-spring.jpg（春节）
+Chinese Spring Festival celebration, red lanterns glowing, red paper couplets on
+ancient doorway, dragon dance in distance, warm festive night, traditional Chinese
+illustration, elegant and vivid, no text, no watermark
+
+图片 3：images/festival-dragon.jpg（端午）
+Dragon Boat Festival scene, colorful dragon boats racing on a river, splashing
+water, zongzi rice dumplings wrapped in bamboo leaves in foreground, traditional
+Chinese painting style, festive atmosphere, no text, no watermark
+
+图片 4：images/festival-midautumn.jpg（中秋）
+Mid-Autumn Festival night, huge bright full moon over traditional Chinese courtyard,
+mooncakes and osmanthus flowers on a table, family silhouette, serene poetic
+atmosphere, elegant illustration, no text, no watermark
+
+图片 5：images/poetry-libai.jpg（李白）
+Ancient Chinese poet Li Bai in flowing robes standing under a full moon beside a
+river, holding a wine cup, Tang dynasty ink wash painting style, poetic and free
+spirit, mountains in background, no text, no watermark
+
+图片 6：images/poetry-landscape.jpg（山水）
+Classic Chinese ink wash landscape painting, misty mountains, pine trees, a small
+pavilion by a stream, calling brush strokes, serene and elegant, traditional silk
+scroll aesthetic, no text, no watermark
+
+图片 7：images/heritage-papercut.jpg（剪纸）
+Intricate Chinese red paper cutting window grilles with flowers, birds and symbolic
+patterns, bright red paper on warm cream background, traditional folk art, flat lay,
+highly detailed, no text, no watermark
+
+图片 8：images/heritage-opera.jpg（京剧脸谱）
+Colorful Peking opera facial masks arranged elegantly, red gold blue white intricate
+patterns, traditional Chinese opera art, dramatic studio lighting, dark background,
+no text, no watermark
+
+图片 9：images/heritage-porcelain.jpg（青花瓷）
+Elegant Chinese blue and white porcelain vase with floral patterns on a wooden table,
+soft natural light, traditional craftsmanship, museum quality photography, neutral
+background, no text, no watermark
+
+图片 10：images/about-courtyard.jpg（庭院）
+Traditional Chinese courtyard architecture with curved roof eaves, wooden lattice
+windows, red lanterns and a stone garden, golden hour light, serene cultural
+atmosphere, high detail photography, no text, no watermark
+
+图片 11：images/culture-tea.jpg（茶艺）
+Chinese tea ceremony, purple clay teapot and cups on bamboo mat, steam rising, warm
+natural light, zen atmosphere, traditional culture photography, no text, no watermark
+
+三、音频生成提示词（代码合成）
+------------------------------------------------------------
+提示词：
+用纯 Python 代码合成一段 24 秒古风背景音乐，采用宫、商、角、徵、羽五声音阶，
+旋律舒缓雅致，音色模拟古琴拨弦（基频 + 二次/三次泛音 + 指数衰减包络），
+采样率 22050Hz，单声道 16bit WAV，无版权风险。
+输出：audio/guqin-background.wav
+
+四、视频生成提示词（代码合成演示视频）
+------------------------------------------------------------
+提示词：
+使用已生成的原创图片制作一段 20 秒网站演示视频，16:9 画幅，每张图片停留 2.5 秒，
+画面下方叠加半透明深色条与中文字幕，依次展示：
+1. 华夏雅韵 · 中国传统文化网 / 首页：水墨横幅 + 三大栏目导航
+2. 传统节日科普 / 春节 · 端午 · 中秋
+3. 古典诗词赏析 / 唐诗宋词，意境悠长
+4. 非遗文化展示 / 剪纸 · 京剧 · 青花瓷
+5. 设计思路 / 统一风格 / 图文卡片 / 简洁导航
+6. 感谢观看 / 弘扬中国传统文化
+输出 MP4（H.264），体积控制在 1MB 以内，并生成封面图。
+输出：video/site-preview.mp4、video/preview-poster.jpg
+
+五、素材后期处理说明
+------------------------------------------------------------
+提示词：
+将生成的 PNG 图片等比缩放（横幅最长边 1600px，其余 1000px），转为 JPEG 质量 84，
+删除原 PNG 以减小站点体积；图片命名统一为英文小写与连字符格式。
+
+============================================================
+备注：联系方式中的邮箱、电话为示例信息，提交作业前请替换为真实信息。
+GitHub 仓库：https://github.com/elara988/web
+GitHub Pages：https://elara988.github.io/web/
+============================================================

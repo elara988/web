@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古典诗词 - 华夏雅韵 · 中国传统文化网</title>
+    <meta name="description" content="唐诗宋词名篇赏析，品读古典诗词中的意境、情感与风骨。">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== 页头 ========== -->
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <span class="seal">华</span>
+            <span class="logo-text"><strong>华夏雅韵</strong><small>中国传统文化网</small></span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航">☰</button>
+        <nav class="main-nav" id="mainNav">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="festivals.html">传统节日</a></li>
+                <li><a href="poetry.html">古典诗词</a></li>
+                <li><a href="heritage.html">非遗文化</a></li>
+                <li><a href="about.html">关于我们</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- ========== 栏目横幅 ========== -->
+    <section class="page-banner" style="background-image:url('images/poetry-libai.jpg');">
+        <div class="container">
+            <p class="crumb"><a href="index.html">首页</a> / 古典诗词</p>
+            <h1>古典诗词</h1>
+            <p>诗言志，词抒情，一字一句皆是千年回响</p>
+        </div>
+    </section>
+
+    <!-- ========== 诗词赏析：标签页交互 ========== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>诗中有<span>画</span>，词中有<span>情</span></h2>
+                <p>点击标签切换名篇，感受诗词里的万里山河与幽微心事</p>
+            </div>
+
+            <div class="tab-group reveal">
+                <div class="tabs" role="tablist">
+                    <button class="tab-btn active" data-panel="poem1" role="tab">李白 · 静夜思</button>
+                    <button class="tab-btn" data-panel="poem2" role="tab">杜甫 · 春望</button>
+                    <button class="tab-btn" data-panel="poem3" role="tab">苏轼 · 水调歌头</button>
+                </div>
+
+                <!-- 第一首 -->
+                <div class="tab-panel active" id="poem1">
+                    <div class="poem-box">
+                        <img src="images/poetry-libai.jpg" alt="李白月下独酌水墨画">
+                        <div class="poem-text">
+                            <h3>静夜思</h3>
+                            <p class="author">〔唐〕李白</p>
+                            <div class="poem-lines">
+                                床前明月光，疑是地上霜。<br>
+                                举头望明月，低头思故乡。
+                            </div>
+                            <p class="poem-note">「举头」与「低头」之间，是游子最朴素的乡愁。语言浅白，意境悠远，成为中国诗歌中最广为传诵的思乡之作。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第二首 -->
+                <div class="tab-panel" id="poem2">
+                    <div class="poem-box">
+                        <img src="images/poetry-landscape.jpg" alt="水墨山水与亭台">
+                        <div class="poem-text">
+                            <h3>春望</h3>
+                            <p class="author">〔唐〕杜甫</p>
+                            <div class="poem-lines">
+                                国破山河在，城春草木深。<br>
+                                感时花溅泪，恨别鸟惊心。<br>
+                                烽火连三月，家书抵万金。<br>
+                                白头搔更短，浑欲不胜簪。
+                            </div>
+                            <p class="poem-note">山河依旧而国事已非，诗人以「溅泪」「惊心」写尽忧国伤时。家书一句，道出战乱中千万人的共同心声。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 第三首 -->
+                <div class="tab-panel" id="poem3">
+                    <div class="poem-box">
+                        <img src="images/festival-midautumn.jpg" alt="中秋圆月与月饼">
+                        <div class="poem-text">
+                            <h3>水调歌头 · 明月几时有（节选）</h3>
+                            <p class="author">〔宋〕苏轼</p>
+                            <div class="poem-lines">
+                                人有悲欢离合，月有阴晴圆缺，此事古难全。<br>
+                                但愿人长久，千里共婵娟。
+                            </div>
+                            <p class="poem-note">由月及人，由悲入达。苏轼把对弟弟的思念升华为对天下人的美好祝愿，豁达之情跃然纸上。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 赏析方法：有序列表 ========== -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="split">
+                <figure class="split-img reveal">
+                    <img src="images/poetry-landscape.jpg" alt="中国水墨山水画">
+                    <figcaption>诗中有画 · 画中有诗</figcaption>
+                </figure>
+                <div class="split-text reveal">
+                    <h3>四步读懂一首诗词</h3>
+                    <ol class="step-list">
+                        <li><strong>知人论世：</strong>了解作者生平与时代背景，才能听懂诗中的弦外之音。</li>
+                        <li><strong>诵读涵泳：</strong>反复朗读，感受平仄节奏与音韵之美。</li>
+                        <li><strong>品味意象：</strong>月、柳、雁、菊等意象，承载着特定的文化情感。</li>
+                        <li><strong>体悟情感：</strong>把个人感受融入诗境，与千年前的诗人心意相通。</li>
+                    </ol>
+                    <blockquote>腹有诗书气自华，最是书香能致远。</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 诗词与节日 ========== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>诗词里的<span>节日</span></h2>
+                <p>当佳节遇上诗笔，便有了流传千年的文化记忆</p>
+            </div>
+            <div class="grid">
+                <article class="card reveal">
+                    <img src="images/festival-spring.jpg" alt="春节喜庆场景">
+                    <div class="card-body">
+                        <h3><span>春节</span>王安石《元日》</h3>
+                        <p>「爆竹声中一岁除，春风送暖入屠苏。」写尽新春的热闹与希望。</p>
+                        <span class="tag">除旧布新</span>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <img src="images/festival-dragon.jpg" alt="端午龙舟">
+                    <div class="card-body">
+                        <h3><span>端午</span>屈原《离骚》</h3>
+                        <p>「路漫漫其修远兮，吾将上下而求索。」风骨长存，端午因此有了精神的重量。</p>
+                        <span class="tag">求索不屈</span>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <img src="images/festival-midautumn.jpg" alt="中秋明月">
+                    <div class="card-body">
+                        <h3><span>中秋</span>苏轼《水调歌头》</h3>
+                        <p>「但愿人长久，千里共婵娟。」把思念化作对天下人的祝愿。</p>
+                        <span class="tag">团圆祝愿</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ========== 页脚 ========== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>关于本站</h4>
+                <p>「华夏雅韵」以弘扬中国传统文化为宗旨，通过传统节日、古典诗词与非遗文化三大栏目，展现中华文化的深厚底蕴与时代之美。</p>
+            </div>
+            <div class="footer-col">
+                <h4>制作人员</h4>
+                <ul>
+                    <li>项目策划：网页设计课程小组</li>
+                    <li>视觉设计：WorkBuddy 协助原创设计</li>
+                    <li>前端开发：HTML + CSS + JavaScript</li>
+                    <li>素材制作：图片 / 音频 / 视频均为原创生成</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>联系方式</h4>
+                <ul>
+                    <li>邮箱：huaxia_yayun@example.com</li>
+                    <li>电话：000-0000-0000</li>
+                    <li>地址：某某大学 · WEB 设计课程</li>
+                    <li><a href="about.html#message">给我们留言 →</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 华夏雅韵 · 中国传统文化网 版权所有 ｜ 本站素材仅用于课程作业展示，请勿商用</p>
+            <p>提交说明：邮箱与电话为示例信息，请在提交前替换为真实联系方式；GitHub 仓库与 Pages 链接见「关于我们」页面。</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backTop" title="回到顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

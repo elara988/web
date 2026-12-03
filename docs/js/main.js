@@ -1,83 +1,151 @@
-/* ==========================================================
-   main.js —— 首页轮播图交互
-   功能：自动播放、左右切换、指示点、悬停暂停、键盘方向键
-   ========================================================== */
-(function () {
-  'use strict';
+/* ===========================================================
+   华夏雅韵 · 中国传统文化网 —— 交互脚本（原生 JavaScript）
+   功能：移动端导航、滚动入场、标签页、图片弹窗、
+        表单校验、回到顶部、背景音乐控制
+   =========================================================== */
 
-  var banner = document.querySelector('.banner');
-  if (!banner) return; // 非首页没有轮播，直接退出
+document.addEventListener("DOMContentLoaded", function () {
 
-  var slides = banner.querySelectorAll('.slide');
-  var dots = banner.querySelectorAll('.banner-dots button');
-  var prevBtn = banner.querySelector('.banner-prev');
-  var nextBtn = banner.querySelector('.banner-next');
-  if (slides.length < 2) return;
-
-  var current = 0;
-  var timer = null;
-  var INTERVAL = 5000; // 自动切换间隔（毫秒）
-
-  /* 切换到指定索引的幻灯片，并同步指示点状态 */
-  function goTo(index) {
-    current = (index + slides.length) % slides.length;
-    slides.forEach(function (slide, i) {
-      slide.classList.toggle('is-active', i === current);
-    });
-    dots.forEach(function (dot, i) {
-      dot.classList.toggle('is-active', i === current);
-    });
-  }
-
-  function next() { goTo(current + 1); }
-  function prev() { goTo(current - 1); }
-
-  function play() {
-    stop();
-    timer = window.setInterval(next, INTERVAL);
-  }
-
-  function stop() {
-    if (timer) {
-      window.clearInterval(timer);
-      timer = null;
+    /* ---------- 1. 移动端导航展开/收起 ---------- */
+    var toggle = document.getElementById("navToggle");
+    var nav = document.getElementById("mainNav");
+    if (toggle && nav) {
+        toggle.addEventListener("click", function () {
+            nav.classList.toggle("open");
+        });
+        // 点击链接后自动收起
+        nav.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                nav.classList.remove("open");
+            });
+        });
     }
-  }
 
-  /* 用户手动操作后重新计时，避免刚点完就被自动切走 */
-  function reset() {
-    stop();
-    play();
-  }
+    /* ---------- 2. 当前页面导航高亮 ---------- */
+    var current = window.location.pathname.split("/").pop() || "index.html";
+    document.querySelectorAll(".main-nav a").forEach(function (link) {
+        var target = link.getAttribute("href").split("/").pop();
+        if (target === current) {
+            link.classList.add("active");
+        }
+    });
 
-  // 绑定左右箭头
-  if (prevBtn) prevBtn.addEventListener('click', function () { prev(); reset(); });
-  if (nextBtn) nextBtn.addEventListener('click', function () { next(); reset(); });
+    /* ---------- 3. 滚动入场动画 ---------- */
+    var revealItems = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        revealItems.forEach(function (item) { observer.observe(item); });
+    } else {
+        revealItems.forEach(function (item) { item.classList.add("visible"); });
+    }
 
-  // 绑定指示点
-  dots.forEach(function (dot, i) {
-    dot.addEventListener('click', function () { goTo(i); reset(); });
-  });
+    /* ---------- 4. 回到顶部 ---------- */
+    var backTop = document.getElementById("backTop");
+    if (backTop) {
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 420) {
+                backTop.classList.add("show");
+            } else {
+                backTop.classList.remove("show");
+            }
+        });
+        backTop.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    }
 
-  // 鼠标悬停暂停，移出恢复
-  banner.addEventListener('mouseenter', stop);
-  banner.addEventListener('mouseleave', play);
+    /* ---------- 5. 标签页切换 ---------- */
+    var tabs = document.querySelectorAll(".tab-btn");
+    tabs.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            var group = btn.closest(".tab-group");
+            if (!group) return;
+            group.querySelectorAll(".tab-btn").forEach(function (b) {
+                b.classList.remove("active");
+            });
+            group.querySelectorAll(".tab-panel").forEach(function (p) {
+                p.classList.remove("active");
+            });
+            btn.classList.add("active");
+            var panel = document.getElementById(btn.dataset.panel);
+            if (panel) panel.classList.add("active");
+        });
+    });
 
-  // 键盘左右方向键切换
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowLeft') { prev(); reset(); }
-    if (e.key === 'ArrowRight') { next(); reset(); }
-  });
+    /* ---------- 6. 图片点击放大弹窗 ---------- */
+    var modal = document.getElementById("imageModal");
+    var modalImg = document.getElementById("modalImage");
+    if (modal && modalImg) {
+        document.querySelectorAll(".gallery figure").forEach(function (figure) {
+            figure.addEventListener("click", function () {
+                var img = figure.querySelector("img");
+                modalImg.src = img.src;
+                modalImg.alt = img.alt;
+                modal.classList.add("open");
+            });
+        });
+        modal.addEventListener("click", function () {
+            modal.classList.remove("open");
+        });
+        var closeBtn = document.getElementById("modalClose");
+        if (closeBtn) {
+            closeBtn.addEventListener("click", function () {
+                modal.classList.remove("open");
+            });
+        }
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") modal.classList.remove("open");
+        });
+    }
 
-  // 页面切到后台时暂停，回来再继续，节省资源
-  document.addEventListener('visibilitychange', function () {
-    if (document.hidden) { stop(); } else { play(); }
-  });
+    /* ---------- 7. 表单校验（前端演示，不提交真实数据） ---------- */
+    var form = document.getElementById("messageForm");
+    if (form) {
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var msg = document.getElementById("formMsg");
+            var name = form.elements["name"].value.trim();
+            var email = form.elements["email"].value.trim();
+            var content = form.elements["content"].value.trim();
+            var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
-  // 初始化
-  goTo(0);
-  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    play();
-  }
-})();
+            if (!name) {
+                msg.textContent = "请填写您的称呼。";
+                return;
+            }
+            if (!emailOk) {
+                msg.textContent = "请填写有效的邮箱地址。";
+                return;
+            }
+            if (content.length < 5) {
+                msg.textContent = "留言内容至少需要 5 个字。";
+                return;
+            }
+            msg.style.color = "#2e7d4f";
+            msg.textContent = "留言已收到，感谢您的关注！（演示页面，信息未实际发送）";
+            form.reset();
+        });
+    }
 
+    /* ---------- 8. 背景音乐播放/暂停 ---------- */
+    var musicBtn = document.getElementById("musicToggle");
+    var audio = document.getElementById("bgAudio");
+    if (musicBtn && audio) {
+        musicBtn.addEventListener("click", function () {
+            if (audio.paused) {
+                audio.play();
+                musicBtn.textContent = "⏸ 暂停古韵";
+            } else {
+                audio.pause();
+                musicBtn.textContent = "▶ 聆听古韵";
+            }
+        });
+    }
+});
