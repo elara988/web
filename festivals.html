@@ -6,6 +6,7 @@
     <title>传统节日 - 华夏雅韵 · 中国传统文化网</title>
     <meta name="description" content="春节、端午、中秋等中国传统节日的由来、习俗与文化寓意科普。">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/detail.css">
 </head>
 <body>
 
@@ -33,7 +34,7 @@
     <!-- ========== 栏目横幅 ========== -->
     <section class="page-banner" style="background-image:url('images/festival-spring.jpg');">
         <div class="container">
-            <p class="crumb"><a href="index.html">首页</a> / 传统节日</p>
+            <p class="crumb" data-detail="crumb"><a href="index.html">首页</a> / 传统节日</p>
             <h1>传统节日</h1>
             <p>四时佳节，藏着中国人最温暖的团圆与守望</p>
         </div>
@@ -46,7 +47,7 @@
                 <h2>一岁<span>四时</span>，节令有序</h2>
                 <p>节日是时间的刻度，也是文化的载体</p>
             </div>
-            <table class="data-table reveal">
+            <table class="data-table reveal" data-detail="table-festivals">
                 <thead>
                     <tr>
                         <th>节日</th>
@@ -99,7 +100,7 @@
                 <p>从万家灯火到一江龙舟，读懂节日背后的中国心</p>
             </div>
             <div class="grid">
-                <article class="card reveal">
+                <article class="card reveal" data-detail="fest-spring">
                     <img src="images/festival-spring.jpg" alt="春节红灯笼与舞龙">
                     <div class="card-body">
                         <h3><span>壹</span>春节 · 万象更新</h3>
@@ -112,7 +113,7 @@
                         <span class="tag">团圆 · 迎新 · 祈福</span>
                     </div>
                 </article>
-                <article class="card reveal">
+                <article class="card reveal" data-detail="fest-dragon">
                     <img src="images/festival-dragon.jpg" alt="端午节龙舟竞渡与粽子">
                     <div class="card-body">
                         <h3><span>贰</span>端午 · 龙舟竞渡</h3>
@@ -125,7 +126,7 @@
                         <span class="tag">追思 · 奋进 · 安康</span>
                     </div>
                 </article>
-                <article class="card reveal">
+                <article class="card reveal" data-detail="fest-midautumn">
                     <img src="images/festival-midautumn.jpg" alt="中秋圆月与月饼">
                     <div class="card-body">
                         <h3><span>叁</span>中秋 · 月圆人圆</h3>
@@ -151,7 +152,7 @@
                     <p>节日不是简单的假期，而是中国人与自然、与祖先、与家人对话的方式。顺应四时，敬畏自然，珍惜团聚——这些价值在节俗中代代相传。</p>
                     <blockquote>人间有味是清欢，节令有情是团圆。</blockquote>
                     <p>从一碗元宵到一壶菊花酒，从门前艾草到手中月饼，传统节日让抽象的文化变得可触、可感、可回味。</p>
-                    <a href="poetry.html" class="btn btn-primary">品读节日诗词 →</a>
+                    <a href="poetry.html" class="btn btn-primary" data-detail="btn-poetry">品读节日诗词 →</a>
                 </div>
                 <figure class="split-img reveal">
                     <img src="images/culture-tea.jpg" alt="中式茶具与茶文化">
@@ -196,7 +197,8 @@
     </div>
 </footer>
 
-<button id="backTop" title="回到顶部">↑</button>
+<button id="backTop" title="回到顶部" data-detail="backtop">↑</button>
 <script src="js/main.js"></script>
+<script src="js/detail.js"></script>
 </body>
 </html>

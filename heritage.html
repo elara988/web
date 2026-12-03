@@ -6,6 +6,7 @@
     <title>非遗文化 - 华夏雅韵 · 中国传统文化网</title>
     <meta name="description" content="剪纸、京剧脸谱、青花瓷等中国传统非遗文化展示与传承思考。">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/detail.css">
 </head>
 <body>
 
@@ -33,7 +34,7 @@
     <!-- ========== 栏目横幅 ========== -->
     <section class="page-banner" style="background-image:url('images/heritage-opera.jpg');">
         <div class="container">
-            <p class="crumb"><a href="index.html">首页</a> / 非遗文化</p>
+            <p class="crumb" data-detail="crumb"><a href="index.html">首页</a> / 非遗文化</p>
             <h1>非遗文化</h1>
             <p>匠心不灭，让古老技艺在当代生活中继续发光</p>
         </div>
@@ -47,7 +48,7 @@
                 <p>一剪一纸、一唱一念、一瓷一画，皆是世代相传的匠心</p>
             </div>
             <div class="grid">
-                <article class="card reveal">
+                <article class="card reveal" data-detail="heritage-papercut">
                     <img src="images/heritage-papercut.jpg" alt="红色剪纸窗花">
                     <div class="card-body">
                         <h3><span>壹</span>中国剪纸</h3>
@@ -55,7 +56,7 @@
                         <span class="tag">国家级非遗 · 民间美术</span>
                     </div>
                 </article>
-                <article class="card reveal">
+                <article class="card reveal" data-detail="heritage-opera">
                     <img src="images/heritage-opera.jpg" alt="京剧脸谱">
                     <div class="card-body">
                         <h3><span>贰</span>京剧脸谱</h3>
@@ -63,7 +64,7 @@
                         <span class="tag">人类非遗 · 传统戏剧</span>
                     </div>
                 </article>
-                <article class="card reveal">
+                <article class="card reveal" data-detail="heritage-porcelain">
                     <img src="images/heritage-porcelain.jpg" alt="青花瓷瓶">
                     <div class="card-body">
                         <h3><span>叁</span>青花瓷</h3>
@@ -82,7 +83,7 @@
                 <h2>非遗<span>画廊</span></h2>
                 <p>点击图片可放大欣赏细节（按 Esc 关闭）</p>
             </div>
-            <div class="gallery reveal">
+            <div class="gallery reveal" data-detail="gallery">
                 <figure>
                     <img src="images/heritage-papercut.jpg" alt="剪纸窗花细节">
                     <figcaption>剪纸 · 窗花寄福</figcaption>
@@ -125,7 +126,7 @@
                         <li>从家庭教育开始，让文化认同自然生长</li>
                     </ul>
                     <blockquote>薪火相传，生生不息。</blockquote>
-                    <a href="about.html#message" class="btn btn-primary">参与文化讨论 →</a>
+                    <a href="about.html#message" class="btn btn-primary" data-detail="btn-discuss">参与文化讨论 →</a>
                 </div>
                 <figure class="split-img reveal">
                     <img src="images/culture-tea.jpg" alt="中式茶道">
@@ -176,7 +177,8 @@
     </div>
 </footer>
 
-<button id="backTop" title="回到顶部">↑</button>
+<button id="backTop" title="回到顶部" data-detail="backtop">↑</button>
 <script src="js/main.js"></script>
+<script src="js/detail.js"></script>
 </body>
 </html>
