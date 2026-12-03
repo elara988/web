@@ -6,6 +6,7 @@
     <title>关于我们 - 华夏雅韵 · 中国传统文化网</title>
     <meta name="description" content="了解华夏雅韵网站的设计思路、制作团队、演示视频与联系方式。">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/detail.css">
 </head>
 <body>
 
@@ -65,7 +66,7 @@
                 <p>从视觉到技术，每一个细节都为文化表达服务</p>
             </div>
             <div class="grid">
-                <article class="card reveal">
+                <article class="card reveal" data-detail="design-cards">
                     <div class="card-body">
                         <h3><span>01</span>色彩体系</h3>
                         <p>以宣纸米色为底，朱红作点睛，墨色承载正文，赭金勾勒细节，呼应传统书画与印章美学。</p>
@@ -100,7 +101,7 @@
                 <h2>项目<span>演示</span></h2>
                 <p>视频时长约 20 秒，已压缩至 1MB 以内，完整展示网站面貌</p>
             </div>
-            <div class="video-wrap reveal" style="max-width:960px;margin:0 auto;">
+            <div class="video-wrap reveal" data-detail="media-video" style="max-width:960px;margin:0 auto;">
                 <video controls poster="video/preview-poster.jpg" preload="metadata">
                     <source src="video/site-preview.mp4" type="video/mp4">
                     您的浏览器不支持视频播放，请下载后观看。
@@ -122,7 +123,7 @@
                     <li><strong>GitHub Pages：</strong><a href="https://elara988.github.io/web/" target="_blank" rel="noopener" style="color:var(--red);text-decoration:underline;">https://elara988.github.io/web/</a></li>
                     <li><strong>目录说明：</strong>根目录含 index.html、ai.txt 以及 images、css、audio、video、js 等文件夹，所有页面文件名均为英文。</li>
                     <li><strong>演示视频：</strong>已嵌入首页与本页，可在线直接播放。</li>
-                    <li><strong>讲解 PPT：</strong><a href="https://raw.githubusercontent.com/elara988/web/main/huaxia-yayun-presentation.pptx" target="_blank" rel="noopener" style="color:var(--red);text-decoration:underline;">下载项目汇报 PPT（11 页）</a>，讲解设计思路、技术要点与完整成果。</li>
+                    <li><strong>讲解 PPT：</strong><a href="https://raw.githubusercontent.com/elara988/web/main/huaxia-yayun-presentation.pptx" target="_blank" rel="noopener" data-detail="btn-ppt" style="color:var(--red);text-decoration:underline;">下载项目汇报 PPT（11 页）</a>，讲解设计思路、技术要点与完整成果。</li>
                 </ul>
             </div>
         </div>
@@ -135,7 +136,7 @@
                 <h2>给我们<span>留言</span></h2>
                 <p>你的建议，是我们继续完善传统文化的动力</p>
             </div>
-            <form class="form-card reveal" id="messageForm" style="max-width:820px;margin:0 auto;" novalidate>
+            <form class="form-card reveal" id="messageForm" data-detail="form-card" style="max-width:820px;margin:0 auto;" novalidate>
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name">您的称呼 <span>*</span></label>
@@ -159,7 +160,7 @@
                     <label for="content">留言内容 <span>*</span></label>
                     <textarea id="content" name="content" placeholder="写下你对网站或传统文化的想法（至少 5 个字）"></textarea>
                 </div>
-                <button type="submit" class="submit-btn">提交留言</button>
+                <button type="submit" class="submit-btn" data-detail="form-submit">提交留言</button>
                 <p class="form-msg" id="formMsg" role="status"></p>
             </form>
         </div>
@@ -200,7 +201,8 @@
     </div>
 </footer>
 
-<button id="backTop" title="回到顶部">↑</button>
+<button id="backTop" title="回到顶部" data-detail="backtop">↑</button>
 <script src="js/main.js"></script>
+<script src="js/detail.js"></script>
 </body>
 </html>
