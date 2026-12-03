@@ -103,6 +103,7 @@ natural light, zen atmosphere, traditional culture photography, no text, no wate
 删除原 PNG 以减小站点体积；图片命名统一为英文小写与连字符格式。
 
 ============================================================
-备注：联系方式中的邮箱、电话为示例信息，提交作业前请替换为真实信息；
-GitHub 仓库与 GitHub Pages 链接需在上传后补充到作业提交材料中。
+备注：联系方式中的邮箱、电话为示例信息，提交作业前请替换为真实信息。
+GitHub 仓库：https://github.com/elara988/web
+GitHub Pages：https://elara988.github.io/web/
 ============================================================
