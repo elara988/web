@@ -1,9 +1,182 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url=./chengdu/">
-  <title>成都</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>华夏雅韵 · 中国传统文化网</title>
+    <meta name="description" content="弘扬中国传统文化，展示传统节日、古典诗词与非遗文化的精美网站。">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>正在进入…</body>
+<body>
+
+<!-- ================= 页头：Logo + 导航 ================= -->
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <span class="seal">华</span>
+            <span class="logo-text">
+                <strong>华夏雅韵</strong>
+                <small>中国传统文化网</small>
+            </span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航">☰</button>
+        <nav class="main-nav" id="mainNav">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="festivals.html">传统节日</a></li>
+                <li><a href="poetry.html">古典诗词</a></li>
+                <li><a href="heritage.html">非遗文化</a></li>
+                <li><a href="about.html">关于我们</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- ================= 首页横幅 ================= -->
+    <section class="hero">
+        <div class="lantern" aria-hidden="true"></div>
+        <div class="hero-content">
+            <span class="eyebrow">传 承 千 年 文 脉</span>
+            <h1>华夏<em>雅韵</em></h1>
+            <p class="hero-sub">寻根千年文脉 · 传承华夏之美</p>
+            <p class="hero-desc">从诗词歌赋到传统节日，从剪纸青花到古琴雅乐，<br>在这里，遇见最动人的中国之美。</p>
+            <div class="btn-row">
+                <a href="#columns" class="btn btn-primary">开始探索 →</a>
+                <a href="about.html#demo" class="btn btn-ghost">观看作品演示</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 栏目导览：卡片布局 ================= -->
+    <section class="section" id="columns">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>三卷<span>华夏</span>，一脉相承</h2>
+                <p>三大主题栏目，带你读懂中国人的文化基因</p>
+            </div>
+            <div class="grid">
+                <article class="card reveal">
+                    <img src="images/festival-spring.jpg" alt="春节红灯笼与舞龙场景">
+                    <div class="card-body">
+                        <h3><span>卷一</span>传统节日</h3>
+                        <p>春节的喜庆、端午的龙舟、中秋的明月——节令里有中国人最温暖的家园记忆。</p>
+                        <span class="tag">节日科普 · 习俗解读</span>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <img src="images/poetry-libai.jpg" alt="李白月下独酌水墨画">
+                    <div class="card-body">
+                        <h3><span>卷二</span>古典诗词</h3>
+                        <p>唐诗的开阔、宋词的婉约，短短数十字，藏着中国人千年的浪漫与风骨。</p>
+                        <span class="tag">名篇赏析 · 意境品读</span>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <img src="images/heritage-papercut.jpg" alt="中国传统红色剪纸窗花">
+                    <div class="card-body">
+                        <h3><span>卷三</span>非遗文化</h3>
+                        <p>一把剪刀、一方戏台、一只青花瓷，匠人手中的绝活是活着的文化史诗。</p>
+                        <span class="tag">非遗展示 · 匠心传承</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 图文展示区：浮动 + 弹性布局 ================= -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="split">
+                <figure class="split-img reveal">
+                    <img src="images/about-courtyard.jpg" alt="中国传统庭院建筑与红灯笼">
+                    <figcaption>传统庭院 · 朱檐灯影</figcaption>
+                </figure>
+                <div class="split-text reveal">
+                    <h3>一砖一瓦，皆是东方美学</h3>
+                    <p>飞檐翘角、木格花窗、影壁回廊，中国传统建筑把礼序与自然写进空间。庭院深深，藏着中国人对天地人和的理解。</p>
+                    <blockquote>各美其美，美人之美，美美与共，天下大同。</blockquote>
+                    <p>本站以「宣纸为底、朱红点睛、墨色为文」，用现代网页语言重新讲述传统故事，让古老文化在屏幕上焕新。</p>
+                    <a href="heritage.html" class="btn btn-primary">了解非遗文化 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 音频：古韵聆听 ================= -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>古韵<span>聆听</span></h2>
+                <p>五声音阶原创旋律，以古琴音色为灵感，静心聆听东方之声</p>
+            </div>
+            <div class="media-card reveal" style="max-width:820px;margin:0 auto;">
+                <h3>♪ 古风背景音乐 ·《雅韵》</h3>
+                <p style="color:var(--ink-soft);font-size:14px;">本音频由代码合成生成，采用宫、商、角、徵、羽五声音阶，无版权顾虑。</p>
+                <audio id="bgAudio" controls loop preload="none">
+                    <source src="audio/guqin-background.wav" type="audio/wav">
+                    您的浏览器不支持音频播放。
+                </audio>
+                <button id="musicToggle" class="btn btn-primary" style="margin-top:14px;">▶ 聆听古韵</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 视频：作品演示 ================= -->
+    <section class="section section-alt" id="demo">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>作品<span>演示</span></h2>
+                <p>3 分钟以内项目演示视频，展示网站设计思路与实际成果</p>
+            </div>
+            <div class="video-wrap reveal" style="max-width:960px;margin:0 auto;">
+                <video controls poster="video/preview-poster.jpg" preload="metadata">
+                    <source src="video/site-preview.mp4" type="video/mp4">
+                    您的浏览器不支持视频播放，请下载后观看。
+                </video>
+            </div>
+            <p style="text-align:center;margin-top:14px;color:var(--ink-soft);font-size:14px;">
+                演示视频约 20 秒，已压缩至 1MB 以内；完整讲解与 PPT 可在提交材料中查看。
+            </p>
+        </div>
+    </section>
+</main>
+
+<!-- ================= 页脚：版权 / 制作人员 / 联系方式 ================= -->
+<footer class="site-footer" id="contact">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>关于本站</h4>
+                <p>「华夏雅韵」以弘扬中国传统文化为宗旨，通过传统节日、古典诗词与非遗文化三大栏目，展现中华文化的深厚底蕴与时代之美。</p>
+            </div>
+            <div class="footer-col">
+                <h4>制作人员</h4>
+                <ul>
+                    <li>项目策划：网页设计课程小组</li>
+                    <li>视觉设计：WorkBuddy 协助原创设计</li>
+                    <li>前端开发：HTML + CSS + JavaScript</li>
+                    <li>素材制作：图片 / 音频 / 视频均为原创生成</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>联系方式</h4>
+                <ul>
+                    <li>邮箱：huaxia_yayun@example.com</li>
+                    <li>电话：000-0000-0000</li>
+                    <li>地址：某某大学 ·  WEB 设计课程</li>
+                    <li><a href="about.html#message">给我们留言 →</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 华夏雅韵 · 中国传统文化网 版权所有 ｜ 本站素材仅用于课程作业展示，请勿商用</p>
+            <p>提交说明：邮箱与电话为示例信息，请在提交前替换为真实联系方式；GitHub 仓库与 Pages 链接见「关于我们」页面。</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backTop" title="回到顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
 </html>
