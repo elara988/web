@@ -6,38 +6,8 @@
 
 /* ---------- 可点击提示标记 ---------- */
 [data-detail] {
-    position: relative;
     cursor: pointer;
 }
-
-/* 悬停时的提示角标 */
-[data-detail]::before {
-    content: "点我查看代码";
-    position: absolute;
-    top: 8px;
-    right: 8px;
-    z-index: 5;
-    background: rgba(164, 39, 30, 0.92);
-    color: #fffdf7;
-    font-size: 11px;
-    letter-spacing: 1px;
-    padding: 4px 9px;
-    border-radius: 2px;
-    opacity: 0;
-    transform: translateY(-4px);
-    transition: opacity .25s ease, transform .25s ease;
-    pointer-events: none;
-    white-space: nowrap;
-    box-shadow: 0 2px 8px rgba(43, 33, 24, .2);
-}
-
-[data-detail]:hover::before {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* 视频/音频/表单等不适合角标的元素 */
-[data-detail].no-badge::before { display: none; }
 
 /* ---------- 详情面板遮罩 ---------- */
 .detail-overlay {
